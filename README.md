@@ -6,8 +6,6 @@ SafeBuy AI reviews the product-listing details you give it, points out what is m
 
 > It assesses *the information you supply*. It cannot verify a seller, guarantee a product is safe, or catch every scam.
 
-**Hosted demo:** [add your Render URL]  ·  **Demo video:** [add your YouTube URL]
-
 ## What it does
 
 - **Evidence-based listing analysis**: each finding shows what was observed, a quote from the listing, why it matters, confidence, and what to verify.
